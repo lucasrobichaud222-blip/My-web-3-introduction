@@ -27,7 +27,7 @@ export function Balance({ address }: { address: Address }) {
   const sol = Number(data.value) / LAMPORTS_PER_SOL;
   return (
     <div>
-      <p className="text-mint">{sol} devnet SOL</p>
+      <p className="text-mint">{sol.toFixed(2)} devnet SOL</p>
       {sol === 0 && (
         <p>
           Empty. Get free SOL at the{" "}

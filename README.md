@@ -19,3 +19,23 @@ Stop it with Ctrl+C.
 - [Build plan](instructions.md)
 - [My progress](PROGRESS.md)
 - [Glossary](GLOSSARY.md)
+
+## Add a guest
+
+Open `web/.env.local` and put each wallet address on its own line, between the quotes:
+
+```
+NEXT_PUBLIC_GUESTS="
+FirstAddress
+SecondAddress
+"
+```
+
+Save, then restart the server (Ctrl+C, then `npm run dev`).
+
+## Test it
+
+```bash
+cd ~/My-web-3-introduction/web
+npm test
+```

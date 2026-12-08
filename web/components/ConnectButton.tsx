@@ -11,7 +11,7 @@ import { address as toAddress } from "@solana/kit";
 import { useClient } from "@solana/react";
 import { useSyncExternalStore } from "react";
 import type { AppClient } from "@/app/providers";
-import { Balance } from "./Balance";
+import { GuestGate } from "./GuestGate";
 
 const button =
   "border-4 border-cream bg-night px-4 py-2 shadow-[4px_4px_0_0_#000] hover:text-gold disabled:opacity-50";
@@ -38,10 +38,8 @@ export function ConnectButton() {
     const { address } = connected.account;
     return (
       <div className="space-y-3">
-        <p title={address}>
-          You are {address.slice(0, 4)}...{address.slice(-4)}
-        </p>
-        <Balance address={toAddress(address)} />
+        {/* key: start fresh when you switch accounts */}
+        <GuestGate key={address} address={toAddress(address)} />
         <button className={button} onClick={() => disconnect.dispatch()}>
           Disconnect
         </button>
