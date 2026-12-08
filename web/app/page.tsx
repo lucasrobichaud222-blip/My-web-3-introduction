@@ -1,3 +1,5 @@
+import { ConnectButton } from "@/components/ConnectButton";
+
 // The clubhouse front page (the address "/").
 export default function Home() {
   return (
@@ -8,6 +10,9 @@ export default function Home() {
         </h1>
         <p className="mt-6">Welcome, this is the power of WEB3, enjoy the useless club!</p>
         <p className="mt-2 text-mint">Running on Solana devnet</p>
+        <div className="mt-6">
+          <ConnectButton />
+        </div>
       </section>
     </main>
   );

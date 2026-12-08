@@ -15,3 +15,8 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Component**: a reusable piece of a web page, written as a function.
 - **npm run dev**: starts the local server so the browser can open my site while I work.
 - **Push**: upload my commits to GitHub.
+- **Connect (wallet)**: share my public address with a site. It cannot move my money.
+- **Signature**: my approval, made with the private key, needed to change anything.
+- **RPC node**: a computer my site asks about Solana.
+- **Lamport**: the smallest piece of SOL (1 SOL = 1,000,000,000).
+- **Hydration error**: the server's and the browser's first draft of a page did not match.
