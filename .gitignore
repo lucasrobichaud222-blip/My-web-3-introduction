@@ -1,0 +1,12 @@
+# downloaded packages and build output
+node_modules/
+.next/
+target/
+.anchor/
+test-ledger/
+
+# secrets: never upload these
+.env
+.env.local
+*.keypair.json
+id.json
