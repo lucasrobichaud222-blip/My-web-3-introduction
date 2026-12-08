@@ -16,7 +16,7 @@ A private-feeling "clubhouse" website for you and your friends, built on Solana 
 - [x] Step 3 — The pixel clubhouse page
 - [x] Step 4 — Connect your wallet
 - [x] Step 5 — The guest list
-- [ ] Step 6 — Write on the wall
+- [x] Step 6 — Write on the wall
 - [x] Step 7 — Read the wall
 - [ ] Step 8 — Put it online and invite a friend
 

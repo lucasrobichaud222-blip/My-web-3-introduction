@@ -1,7 +1,7 @@
 # My Web3 Progress
 
 ## Current position
-Level 1 (the wall). Left: the Reject test of step 6, then step 8 (put it online).
+Level 1 (the wall). Steps 1-7 done. Now: step 8 (put it online).
 The pixel room is at /club, in web/components/useless-club, wired in web/components/club/Club.tsx.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
