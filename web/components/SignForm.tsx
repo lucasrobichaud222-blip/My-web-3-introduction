@@ -57,7 +57,7 @@ export function SignForm() {
             target="_blank"
             rel="noreferrer"
           >
-            See it on Explorer
+            View on Solscan
           </a>
         </p>
       ) : null}

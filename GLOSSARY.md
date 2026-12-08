@@ -21,3 +21,9 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Lamport**: the smallest piece of SOL (1 SOL = 1,000,000,000).
 - **.env.local**: a private settings file on my computer, never uploaded to GitHub.
 - **Hydration error**: the server's and the browser's first draft of a page did not match.
+- **Transaction**: a signed request to change something on the chain, like a signed cheque.
+- **Memo program**: a ready-made program on Solana that records a short text.
+- **Transaction signature**: the unique ID of a transaction, like a receipt number.
+- **Fee**: the tiny amount of SOL paid to process a transaction.
+- **Block explorer (Solscan)**: a website for looking up anything on the chain.
+- **Mainnet**: the real Solana network, with real money. This course never uses it.

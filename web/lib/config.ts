@@ -6,7 +6,7 @@ export const CHAIN = "solana:devnet";
 export const FAUCET_URL = "https://faucet.solana.com";
 
 export const explorerTxUrl = (signature: string) =>
-  `https://explorer.solana.com/tx/${signature}?cluster=devnet`;
+  `https://solscan.io/tx/${signature}?cluster=devnet`;
 
 export { MEMO_TAG } from "./wall";
 export const MAX_MESSAGE_LENGTH = 140;

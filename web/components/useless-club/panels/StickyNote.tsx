@@ -1,4 +1,5 @@
 // One note on the board: text, short author address, time.
+import { explorerTxUrl } from "@/lib/config";
 import { formatTime, shortAddress } from "../lib/format";
 import type { Note } from "../types";
 
@@ -13,6 +14,10 @@ export function StickyNote({ note, index }: { note: Note; index: number }) {
         <span title={note.author}>{shortAddress(note.author)}</span>
         <time dateTime={note.time.toISOString()} suppressHydrationWarning>{formatTime(note.time)}</time>
       </p>
+      {/* a note's id is its transaction signature */}
+      <a href={explorerTxUrl(note.id)} target="_blank" rel="noreferrer" className="mt-1 block text-base underline">
+        View on Solscan ↗
+      </a>
     </li>
   );
 }

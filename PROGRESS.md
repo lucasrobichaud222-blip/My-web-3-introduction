@@ -1,12 +1,10 @@
 # My Web3 Progress
 
 ## Current position
-Steps 6 and 7 are built but not yet tested by me (not ticked, not committed).
+Level 1 (the wall). Left: the Reject test of step 6, then step 8 (put it online).
 The pixel room is at /club, in web/components/useless-club, wired in web/components/club/Club.tsx.
-To do: test posting and reading notes. Then delete web/components/useless-club/demo and commit.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
-Open question: can someone not on the guest list still use Solana or read my transactions?
 
 ## Completed
 - [ ] Wall (instructions.md steps 1-8)
@@ -20,3 +18,8 @@ Open question: can someone not on the guest list still use Solana or read my tra
 - What I built: the build plan, the safety net (step 1), a devnet wallet (step 2), the pixel page (step 3), wallet connection (step 4), guest list (step 5)
 - What I learned: repository, commit, .gitignore, public vs private key, WSL, running a dev server
 - What confused me (review next time): what a dApp is
+
+### 2026-12-08
+- What I built: the pixel room, pinning notes on devnet, reading them back, a Solscan link on each note
+- What I learned: a note is a transaction with a signature; the blockchain is public
+- What confused me (review next time): devnet is a separate practice network, not a branch of the main one

@@ -17,7 +17,7 @@ A private-feeling "clubhouse" website for you and your friends, built on Solana 
 - [x] Step 4 — Connect your wallet
 - [x] Step 5 — The guest list
 - [ ] Step 6 — Write on the wall
-- [ ] Step 7 — Read the wall
+- [x] Step 7 — Read the wall
 - [ ] Step 8 — Put it online and invite a friend
 
 ## The final result
@@ -28,7 +28,7 @@ You send your friend a link. They open it and click **Connect wallet** (Phantom)
 - If not, they see "You're not on the list" with their address and a **Copy** button, so they can send it to you.
 - Inside, they see their address and devnet SOL balance. If the balance is empty, a link to the free faucet appears.
 - They write a message (140 characters max) and sign it. It is saved on the Solana blockchain.
-- The wall shows the latest 20 messages from guest-list wallets: who, what, when, and a link to Solana Explorer.
+- The wall shows the latest 20 messages from guest-list wallets: who, what, when, and a link to Solscan (devnet).
 
 **Important:** nothing here is secret. Anyone can read these messages and addresses on the blockchain. The guest list only controls what your website shows and who can use its buttons. Never write anything private on the wall.
 
@@ -150,7 +150,7 @@ My-web-3-introduction/
 
 ### Step 7 — Read the wall
 **Goal:** see everyone's messages.
-**Build:** `lib/wall.ts` collects recent transactions for each guest, keeps `uc1:` memos, confirms the guest paid and signed, shows the latest 20 (short address, message, time, Explorer link) and refreshes after sending. Fetch one request at a time, because the free RPC node limits how fast you may ask. Add `lib/wall.test.ts` (run with `node --test`).
+**Build:** `lib/wall.ts` collects recent transactions for each guest, keeps `uc1:` memos, confirms the guest paid and signed, shows the latest 20 (short address, message, time, Solscan link) and refreshes after sending. Fetch one request at a time, because the free RPC node limits how fast you may ask. Add `lib/wall.test.ts` (run with `node --test`).
 **Learn:** reading history from the chain, never trusting data without checking who signed it.
 **Check:** your messages appear after a page reload. The test passes and includes: a stranger's memo that mentions a guest is rejected.
 **Your turn:** show "you" next to your own messages.

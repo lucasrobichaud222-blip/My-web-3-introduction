@@ -21,7 +21,7 @@ const pixel = VT323({ weight: "400", subsets: ["latin"], variable: "--font-vt323
 import { ClubRoom } from "@/components/useless-club/room/ClubRoom";
 <ClubRoom notes={notes} onPostNote={post} address={addr} balance={bal} onDisconnect={bye} />
 ```
-`demo/ClubRoomDemo.tsx` shows it with fake data. Delete `demo/` when you connect real data.
+It is connected to real devnet data in `web/components/club/Club.tsx`.
 
 ## 3. Add a new object
 1. Draw it in `art/objects/` (an SVG, 16 pixels per tile).
