@@ -6,7 +6,7 @@ export default function Home() {
         <h1 className="font-title text-2xl leading-relaxed text-gold">
           Useless Club
         </h1>
-        <p className="mt-6">Welcome, this is my test project on the web3 and sol blockchain.</p>
+        <p className="mt-6">Welcome, this is the power of WEB3, enjoy the useless club!</p>
         <p className="mt-2 text-mint">Running on Solana devnet</p>
       </section>
     </main>
