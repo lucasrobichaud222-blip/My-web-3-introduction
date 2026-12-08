@@ -9,7 +9,8 @@ import { CHAIN, RPC_URL } from "@/lib/config";
 // One client for the whole site: it finds wallets and talks to an RPC node.
 const client = createClient()
   .use(walletSigner({ chain: CHAIN }))
-  .use(solanaDevnetRpc({ rpcUrl: RPC_URL }));
+  // Version 0 transactions: the long-established format wallets understand.
+  .use(solanaDevnetRpc({ rpcUrl: RPC_URL, transactionConfig: { version: 0 } }));
 
 export type AppClient = typeof client;
 

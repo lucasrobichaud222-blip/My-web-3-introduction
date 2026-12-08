@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../components/useless-club/theme.css";
 
 /* The clubhouse colours and fonts. Change a value here and the whole site follows. */
 @theme inline {

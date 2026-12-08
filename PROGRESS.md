@@ -1,7 +1,9 @@
 # My Web3 Progress
 
 ## Current position
-Step 6 of instructions.md: write on the wall.
+Steps 6 and 7 are built but not yet tested by me (not ticked, not committed).
+The pixel room is at /club, in web/components/useless-club, wired in web/components/club/Club.tsx.
+To do: test posting and reading notes. Then delete web/components/useless-club/demo and commit.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 Open question: can someone not on the guest list still use Solana or read my transactions?

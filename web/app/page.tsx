@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ConnectButton } from "@/components/ConnectButton";
 
 // The clubhouse front page (the address "/").
@@ -13,6 +14,9 @@ export default function Home() {
         <div className="mt-6">
           <ConnectButton />
         </div>
+        <Link className="mt-6 inline-block text-gold underline" href="/club">
+          Walk into the pixel room
+        </Link>
       </section>
     </main>
   );

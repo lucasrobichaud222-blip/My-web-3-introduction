@@ -1,0 +1,65 @@
+/* Useless Club theme: Solana neon. Colours, fonts, shadows, small animations.
+   Import this once in your global CSS, after `@import "tailwindcss";`. */
+@theme {
+  --color-void: #0b0a16; /* page background */
+  --color-deck: #16132b; /* panels */
+  --color-frost: #ece9ff; /* main text */
+  --color-ink: #05040b; /* outlines and shadows */
+  --color-sol-purple: #9945ff;
+  --color-sol-violet: #c29bff; /* lighter purple for text and notes */
+  --color-sol-green: #14f195;
+  --color-sol-cyan: #4fd1ff;
+  --color-danger: #ff6b8b;
+
+  /* In Next.js, next/font sets --font-press-start and --font-vt323. */
+  --font-title: var(--font-press-start, "Press Start 2P"), monospace;
+  --font-pixel: var(--font-vt323, "VT323"), monospace;
+
+  --shadow-hard: 4px 4px 0 0 #05040b;
+  --shadow-hard-sm: 2px 2px 0 0 #05040b;
+  --shadow-neon: 6px 6px 0 0 #9945ff; /* purple hard shadow for big boxes */
+}
+
+/* Crisp pixels everywhere inside the room. */
+.uc-crisp { image-rendering: pixelated; shape-rendering: crispEdges; }
+
+/* Purple-to-green text, like the Solana gradient. */
+.uc-grad-text {
+  background: linear-gradient(90deg, #9945ff, #4fd1ff 55%, #14f195);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* Faint tech grid behind the page. */
+.uc-grid-bg {
+  background-color: #0b0a16;
+  background-image:
+    linear-gradient(#9945ff14 1px, transparent 1px),
+    linear-gradient(90deg, #9945ff14 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Old-monitor scanlines laid over the room. */
+.uc-scanlines {
+  background: repeating-linear-gradient(to bottom, #ffffff0a 0 1px, transparent 1px 3px);
+}
+
+@keyframes uc-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+.uc-pulse { animation: uc-pulse 2.4s steps(4) infinite; }
+
+@keyframes uc-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+.uc-blink { animation: uc-blink 1s steps(1) infinite; }
+
+@keyframes uc-hop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+.uc-hop { animation: uc-hop 1s steps(2) infinite; }
+
+/* A data packet sliding along the block chain. */
+@keyframes uc-travel { from { transform: translateX(0); } to { transform: translateX(52px); } }
+.uc-travel { animation: uc-travel 2.6s steps(26) infinite; }
+
+/* Tiny squares rising off the servers. */
+@keyframes uc-rise { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-14px); opacity: 0; } }
+.uc-rise { animation: uc-rise 1.8s steps(7) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .uc-pulse, .uc-blink, .uc-hop, .uc-travel, .uc-rise { animation: none; }
+}

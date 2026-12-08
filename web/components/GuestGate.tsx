@@ -4,6 +4,7 @@ import type { Address } from "@solana/kit";
 import { useState } from "react";
 import { GUESTS } from "@/lib/config";
 import { Balance } from "./Balance";
+import { SignForm } from "./SignForm";
 
 // The door of the clubhouse. It only controls what this website shows:
 // everything on the blockchain stays public.
@@ -18,6 +19,7 @@ export function GuestGate({ address }: { address: Address }) {
           You are {address.slice(0, 4)}...{address.slice(-4)}
         </p>
         <Balance address={address} />
+        <SignForm />
       </>
     );
   }
