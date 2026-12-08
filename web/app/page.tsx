@@ -1,0 +1,14 @@
+// The clubhouse front page (the address "/").
+export default function Home() {
+  return (
+    <main className="flex flex-1 items-center justify-center p-6">
+      <section className="w-full max-w-xl border-4 border-cream bg-panel p-8 text-center shadow-[8px_8px_0_0_#000]">
+        <h1 className="font-title text-2xl leading-relaxed text-gold">
+          Useless Club
+        </h1>
+        <p className="mt-6">Welcome, this is my test project on the web3 and sol blockchain.</p>
+        <p className="mt-2 text-mint">Running on Solana devnet</p>
+      </section>
+    </main>
+  );
+}

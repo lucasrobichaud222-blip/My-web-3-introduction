@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* The clubhouse colours and fonts. Change a value here and the whole site follows. */
+@theme inline {
+  --color-night: #1a1633;
+  --color-panel: #2b2554;
+  --color-cream: #f6ecd2;
+  --color-gold: #ffcc4d;
+  --color-mint: #5ef2b0;
+  --font-title: var(--font-press-start);
+  --font-body: var(--font-vt323);
+}
+
+body {
+  background: var(--color-night);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+}

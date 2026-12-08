@@ -12,8 +12,8 @@ A private-feeling "clubhouse" website for you and your friends, built on Solana 
 ## Progress
 
 - [x] Step 1 — Project home and safety net
-- [ ] Step 2 — Test wallet and free devnet SOL
-- [ ] Step 3 — The pixel clubhouse page
+- [x] Step 2 — Test wallet and free devnet SOL
+- [x] Step 3 — The pixel clubhouse page
 - [ ] Step 4 — Connect your wallet
 - [ ] Step 5 — The guest list
 - [ ] Step 6 — Write on the wall
@@ -69,7 +69,7 @@ This differs from the original curriculum, which sends every message to one fixe
 | Fees | Each person uses the free faucet | Teaches how fees work; no secret key on a server |
 | Look | Pixel art with CSS and a pixel font | No image files to draw |
 | Hosting | Vercel free plan | A link your friends can open |
-| Command-line tools | Later, in WSL (Linux inside Windows) | The wall only needs Node and Git, already installed |
+| Where we code | WSL (Ubuntu, Linux inside Windows), moved there during Step 3 | Windows Smart App Control blocked Next.js's compiler; the Solana tools need WSL later anyway |
 
 **Why no Google login now:** it was planned with Phantom's toolkit, but when checked on 2026-12-07, Phantom's docs said new app sign-ups were paused.
 
@@ -186,7 +186,7 @@ Each adds a page to the same app.
 | No Connect option | Phantom extension missing or locked | Install or unlock it, reload |
 | "Not on the list" for a friend | Address mistyped, or no redeploy | Paste the full address, redeploy |
 | `npm run dev` fails | Wrong folder or packages missing | `cd web`, then `npm install` |
-| Strange errors after many installs | OneDrive syncing `node_modules` | Pause OneDrive, or move the project outside OneDrive |
+| Windows says it blocked `next-swc` | You are running the old Windows copy | Work in the Linux copy: `~/My-web-3-introduction` in Ubuntu |
 
 ## Glossary
 

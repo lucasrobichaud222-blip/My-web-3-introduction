@@ -1,7 +1,9 @@
 # My Web3 Progress
 
 ## Current position
-Step 2 of instructions.md: test wallet and free devnet SOL
+Step 4 of instructions.md: connect your wallet.
+The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
+Review next time: what does `npm run dev` do?
 
 ## Completed
 - [ ] Wall (instructions.md steps 1-8)
@@ -12,6 +14,6 @@ Step 2 of instructions.md: test wallet and free devnet SOL
 
 ## Session log
 ### 2026-12-07
-- What I built: the build plan, and the project's safety net (step 1)
-- What I learned: repository, commit, .gitignore
+- What I built: the build plan, the safety net (step 1), a devnet wallet (step 2), the pixel page (step 3)
+- What I learned: repository, commit, .gitignore, public vs private key, WSL, running a dev server
 - What confused me (review next time): what a dApp is
