@@ -98,3 +98,17 @@ The command used for my token:
 ```bash
 spl-token initialize-metadata Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT "Lebanon Points" "LBN" https://my-web-3-introduction.vercel.app/points.json
 ```
+
+| Command | What it does |
+|---|---|
+| `spl-token display <MINT>` | Show a token's supply, authorities, name, symbol and link |
+
+## Ideas to remember
+
+- **Wallets:** each has its own private key, so its own address. My CLI wallet and Phantom are different.
+- **Fee:** the sender pays it. A simple transfer cost 0.000005 SOL (5,000 lamports).
+- **Mint account:** the token's official record. **Token account:** one wallet's pocket for that token.
+- **Supply:** all points in existence. Sending points does not change it; minting raises it.
+- **Mint authority:** only this wallet can create points. Right now: my CLI wallet.
+- **Rent:** a small SOL deposit paid to store a new account.
+- **Decimals** and metadata room are chosen when the token is created.

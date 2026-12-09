@@ -2,7 +2,7 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: steps 9-10 done (token Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT, commands in SOLANA-CLI.md). Next: step 11 (name, symbol, image). Still to answer: the Level 1 final questions.
+Level 2: steps 9-11 done (Lebanon Points, LBN, mint Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT; commands in SOLANA-CLI.md). Next: step 12 (/points page). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
@@ -24,3 +24,5 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - What I learned: a note is a transaction with a signature; the blockchain is public
 - What confused me (review next time): devnet is a separate practice network, not a branch of the main one
 - Also: deployed the site on Vercel (step 8); only the production address is public
+- Level 2 so far: installed the Solana CLI, created Lebanon Points, minted 100, sent 30 to Phantom, added name, symbol and image
+- Review: supply stays the same when points are sent; the name is on-chain, the picture is on my website
