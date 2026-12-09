@@ -19,6 +19,7 @@ Stop it with Ctrl+C.
 - [Build plan](instructions.md)
 - [My progress](PROGRESS.md)
 - [Glossary](GLOSSARY.md)
+- [Solana CLI cheat sheet](SOLANA-CLI.md)
 
 ## Add a guest
 

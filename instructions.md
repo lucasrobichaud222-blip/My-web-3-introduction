@@ -18,7 +18,7 @@ A private-feeling "clubhouse" website for you and your friends, built on Solana 
 - [x] Step 5 — The guest list
 - [x] Step 6 — Write on the wall
 - [x] Step 7 — Read the wall
-- [ ] Step 8 — Put it online and invite a friend
+- [x] Step 8 — Put it online and invite a friend
 
 ## The final result
 
@@ -162,6 +162,21 @@ My-web-3-introduction/
 **Learn:** deploying, settings on a server. Note that the guest list is visible inside the website's code, which is fine because addresses are public.
 **Check:** your friend installs Phantom, switches to devnet, opens the link, sends you their address, gets added (then you redeploy), gets faucet SOL and signs the wall. You see their message.
 **Final questions:** what happens, step by step, when you click "Sign the wall"? Can anyone delete a message?
+
+## Level 2 roadmap — Useless Points (not started)
+
+Your own points token on devnet. For learning only: never sold or traded.
+Check the current official docs before each step.
+
+- [x] Step 9 — Install the Solana CLI in Ubuntu, create a separate devnet wallet in the terminal, send SOL. **Check:** the balance changes on Solscan.
+- [ ] Step 10 — Create the token by hand: mint, token account, mint some points, transfer to Phantom. **Check:** Phantom shows the points.
+- [ ] Step 11 — Give it a name, symbol and image. **Check:** Phantom and Solscan show them.
+- [ ] Step 12 — `/points` page: show my balance. **Check:** it matches Phantom.
+- [ ] Step 13 — Send points to another address. **Check:** both balances change.
+- [ ] Step 14 — "Award points" button, only for the mint authority. **Check:** it works for you and fails for your friend.
+- [ ] Step 15 — Your challenge: a leaderboard sorted by balance. **Check:** the order matches the real balances.
+
+**Checkpoint questions:** mint account vs my token account? Why can only I create points? What if I removed the mint authority?
 
 ## Later chapters (detailed when you get there)
 

@@ -1,13 +1,13 @@
 # My Web3 Progress
 
 ## Current position
-Level 1 (the wall). Steps 1-7 done. Now: step 8 (put it online).
-The pixel room is at /club, in web/components/useless-club, wired in web/components/club/Club.tsx.
+Level 1 done: online at https://my-web-3-introduction.vercel.app/club
+Level 2: step 9 done (Solana CLI, cheat sheet in SOLANA-CLI.md). Next: step 10 (create the token). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
 ## Completed
-- [ ] Wall (instructions.md steps 1-8)
+- [x] Wall (instructions.md steps 1-8)
 - [ ] Level 2 - Token
 - [ ] Level 3 - Badges
 - [ ] Level 4 - Vote board
@@ -23,3 +23,4 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - What I built: the pixel room, pinning notes on devnet, reading them back, a Solscan link on each note
 - What I learned: a note is a transaction with a signature; the blockchain is public
 - What confused me (review next time): devnet is a separate practice network, not a branch of the main one
+- Also: deployed the site on Vercel (step 8); only the production address is public

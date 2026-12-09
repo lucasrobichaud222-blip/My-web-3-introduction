@@ -27,3 +27,7 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Fee**: the tiny amount of SOL paid to process a transaction.
 - **Block explorer (Solscan)**: a website for looking up anything on the chain.
 - **Mainnet**: the real Solana network, with real money. This course never uses it.
+- **Deploy**: copy my site to a computer that is always on, with a public address.
+- **Production**: the live version of the site that everyone visits.
+- **CLI**: a tool I control by typing commands.
+- **Keypair file**: the file holding my CLI wallet's private key. Never share it.
