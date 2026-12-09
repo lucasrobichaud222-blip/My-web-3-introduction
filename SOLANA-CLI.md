@@ -47,3 +47,54 @@ The transfer prints a **Signature**. Put it in this address:
 ```
 https://solscan.io/tx/YOUR_SIGNATURE?cluster=devnet
 ```
+
+## Tokens
+
+My points token (mint address): `Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT`
+
+| Command | What it does |
+|---|---|
+| `spl-token create-token --program-2022 --enable-metadata --decimals 0` | Create a new mint (whole points, room for a name and image) |
+| `spl-token create-account <MINT>` | Create my token account (my pocket) for that token |
+| `spl-token mint <MINT> <AMOUNT>` | Create new points (mint authority only) |
+| `spl-token transfer <MINT> <AMOUNT> <WHO_RECEIVES> --fund-recipient` | Send points, creating the receiver's token account if needed |
+| `spl-token accounts` | Show my token balances |
+| `spl-token supply <MINT>` | Show how many points exist in total |
+
+## Token name, symbol and image (metadata)
+
+The chain stores the name, the symbol and a **link**. The picture itself is too expensive to store there, so a website holds it.
+
+```
+token (on-chain): name, symbol, link ──► points.json (website) ──► points.png (website)
+```
+
+### Hold the image on the web
+
+1. Put a square image you made, or may use, in `web/public/points.png`.
+2. Create `web/public/points.json`:
+   ```json
+   {
+     "name": "YOUR NAME",
+     "symbol": "YOUR SYMBOL",
+     "description": "One short sentence.",
+     "image": "https://my-web-3-introduction.vercel.app/points.png"
+   }
+   ```
+3. Commit and push. Vercel redeploys, and everything in `web/public/` becomes public.
+4. Open `https://my-web-3-introduction.vercel.app/points.json` and its image link in the browser. Both must load before going on.
+
+If the website or the files disappear, the token keeps its name and symbol but loses its picture.
+
+### Commands
+
+| Command | What it does |
+|---|---|
+| `spl-token initialize-metadata <MINT> "<NAME>" "<SYMBOL>" <LINK_TO_JSON>` | Add name, symbol and link (once) |
+| `spl-token update-metadata <MINT> <FIELD> "<NEW_VALUE>"` | Change `name`, `symbol` or `uri` later |
+
+The command used for my token:
+
+```bash
+spl-token initialize-metadata Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT "Lebanon Points" "LBN" https://my-web-3-introduction.vercel.app/points.json
+```

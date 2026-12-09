@@ -2,7 +2,7 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: step 9 done (Solana CLI, cheat sheet in SOLANA-CLI.md). Next: step 10 (create the token). Still to answer: the Level 1 final questions.
+Level 2: steps 9-10 done (token Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT, commands in SOLANA-CLI.md). Next: step 11 (name, symbol, image). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 

@@ -169,7 +169,7 @@ Your own points token on devnet. For learning only: never sold or traded.
 Check the current official docs before each step.
 
 - [x] Step 9 — Install the Solana CLI in Ubuntu, create a separate devnet wallet in the terminal, send SOL. **Check:** the balance changes on Solscan.
-- [ ] Step 10 — Create the token by hand: mint, token account, mint some points, transfer to Phantom. **Check:** Phantom shows the points.
+- [x] Step 10 — Create the token by hand: mint, token account, mint some points, transfer to Phantom. **Check:** Phantom shows the points.
 - [ ] Step 11 — Give it a name, symbol and image. **Check:** Phantom and Solscan show them.
 - [ ] Step 12 — `/points` page: show my balance. **Check:** it matches Phantom.
 - [ ] Step 13 — Send points to another address. **Check:** both balances change.

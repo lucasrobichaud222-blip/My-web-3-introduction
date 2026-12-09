@@ -31,3 +31,10 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Production**: the live version of the site that everyone visits.
 - **CLI**: a tool I control by typing commands.
 - **Keypair file**: the file holding my CLI wallet's private key. Never share it.
+- **Token**: something countable that wallets can hold, here my club points.
+- **Mint account**: the token's official record: supply, decimals, who may create more.
+- **Token account**: one wallet's pocket for one token.
+- **Mint authority**: the only wallet allowed to create new points.
+- **Supply**: all points in existence; sending them does not change it.
+- **Rent**: a small SOL deposit that keeps an account stored on the chain.
+- **Metadata**: a token's name, symbol and image.
