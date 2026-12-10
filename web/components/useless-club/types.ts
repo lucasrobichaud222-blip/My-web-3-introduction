@@ -1,5 +1,5 @@
 // Shared types for the Useless Club room.
-import type { ComponentType } from "react";
+import type { ComponentType, ReactNode } from "react";
 
 /** One sticky note on the notice board. */
 export type Note = { id: string; author: string; text: string; time: Date };
@@ -11,6 +11,11 @@ export type ClubRoomProps = {
   address: string;
   balance: number | null; // null = still loading
   onDisconnect: () => void;
+  /** Club points (e.g. LBN). null = still loading. */
+  points?: number | null;
+  pointsSymbol?: string;
+  /** The "send points" form, built outside the room because it needs the wallet. */
+  sendPointsSlot?: ReactNode;
   /** Optional extras for nicer states. */
   notesLoading?: boolean;
   notesError?: string | null;

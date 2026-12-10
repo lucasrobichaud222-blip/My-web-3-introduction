@@ -7,9 +7,11 @@ import Link from "next/link";
 import { Fragment, useCallback, useMemo } from "react";
 import type { AppClient } from "@/app/providers";
 import { ConnectButton } from "@/components/ConnectButton";
+import { SendPoints } from "@/components/points/SendPoints";
+import { usePoints } from "@/components/points/usePoints";
 import { ClubRoom } from "@/components/useless-club/room/ClubRoom";
 import { PixelButton } from "@/components/useless-club/ui/PixelButton";
-import { GUESTS } from "@/lib/config";
+import { GUESTS, POINTS_SYMBOL } from "@/lib/config";
 import { explainSendError } from "@/lib/send-error";
 import { MEMO_TAG, readWall } from "@/lib/wall";
 
@@ -27,6 +29,7 @@ function ConnectedRoom({ address, onDisconnect }: { address: Address; onDisconne
     [client],
   );
   const wall = useRequest(loadWall);
+  const points = usePoints(address);
 
   async function postNote(text: string) {
     try {
@@ -50,6 +53,13 @@ function ConnectedRoom({ address, onDisconnect }: { address: Address; onDisconne
         notesError={!wall.data && wall.error ? "Couldn't load the board. Reload the page to retry." : null}
         onPostNote={postNote}
         onDisconnect={onDisconnect}
+        points={points.points}
+        pointsSymbol={POINTS_SYMBOL}
+        sendPointsSlot={
+          points.points !== null && (
+            <SendPoints address={address} balance={points.points} onSent={points.refresh} />
+          )
+        }
       />
       <p className="font-pixel text-xl text-frost/70">
         Click or tap the floor to walk. Click the <span className="text-sol-green">notice board</span> or

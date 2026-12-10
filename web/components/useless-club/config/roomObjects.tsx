@@ -1,8 +1,10 @@
 // ALL clickable objects live in this one list.
 // To add an object: draw its Art, write its Panel, add one entry here.
 // Positions are in tiles (the room is 16 x 11, walls on the edges).
+import { CountingMachineArt } from "../art/objects/CountingMachineArt";
 import { FrontDeskArt } from "../art/objects/FrontDeskArt";
 import { NoticeBoardArt } from "../art/objects/NoticeBoardArt";
+import { CountingMachinePanel } from "../panels/CountingMachinePanel";
 import { FrontDeskPanel } from "../panels/FrontDeskPanel";
 import { NoticeBoardPanel } from "../panels/NoticeBoardPanel";
 import type { RoomObject } from "../types";
@@ -27,5 +29,15 @@ export const ROOM_OBJECTS: RoomObject[] = [
     face: "up",
     Art: FrontDeskArt,
     Panel: FrontDeskPanel,
+  },
+  {
+    id: "points-counter",
+    name: "Points Counter",
+    x: 12, y: 2, w: 2, h: 2,
+    blocks: true,
+    standAt: { x: 12, y: 4 },
+    face: "up",
+    Art: CountingMachineArt,
+    Panel: CountingMachinePanel,
   },
 ];
