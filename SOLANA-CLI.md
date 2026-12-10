@@ -112,3 +112,11 @@ spl-token initialize-metadata Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT "Leba
 - **Mint authority:** only this wallet can create points. Right now: my CLI wallet.
 - **Rent:** a small SOL deposit paid to store a new account.
 - **Decimals** and metadata room are chosen when the token is created.
+
+## Send points to Phantom (example)
+
+```bash
+spl-token transfer Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT 20 <PHANTOM_ADDRESS> --fund-recipient
+```
+
+Points use `spl-token transfer`; plain SOL uses `solana transfer`.

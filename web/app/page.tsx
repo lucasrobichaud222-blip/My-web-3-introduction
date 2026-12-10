@@ -17,6 +17,10 @@ export default function Home() {
         <Link className="mt-6 inline-block text-gold underline" href="/club">
           Walk into the pixel room
         </Link>
+        <br />
+        <Link className="mt-3 inline-block text-gold underline" href="/points">
+          My Lebanon Points
+        </Link>
       </section>
     </main>
   );

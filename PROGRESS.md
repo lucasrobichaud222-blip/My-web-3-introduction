@@ -2,7 +2,7 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: steps 9-11 done (Lebanon Points, LBN, mint Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT; commands in SOLANA-CLI.md). Next: step 12 (/points page). Still to answer: the Level 1 final questions.
+Level 2: steps 9-13 done (Lebanon Points: CLI token, /points page, Send box). Next: step 14 (Award points button, mint authority only). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
@@ -26,3 +26,6 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - Also: deployed the site on Vercel (step 8); only the production address is public
 - Level 2 so far: installed the Solana CLI, created Lebanon Points, minted 100, sent 30 to Phantom, added name, symbol and image
 - Review: supply stays the same when points are sent; the name is on-chain, the picture is on my website
+- Also: built the /points page (balance) and a Send box, which builds two instructions in one transaction
+- Review: who pays the deposit for a new token account? Why does the site check amounts before Phantom?
+- Note: a Windows program also uses port 3000, so run the club with `npm run dev -- -p 3001`

@@ -38,3 +38,6 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Supply**: all points in existence; sending them does not change it.
 - **Rent**: a small SOL deposit that keeps an account stored on the chain.
 - **Metadata**: a token's name, symbol and image.
+- **Associated token account (ATA)**: a wallet's standard pocket for one token; its address is worked out from the owner and the mint.
+- **Instruction**: one action inside a transaction. A transaction can hold several, and they succeed or fail together.
+- **Port**: a numbered door on my computer. The club runs on 3001 because Windows uses 3000.
