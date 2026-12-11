@@ -44,3 +44,4 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Mint to**: the instruction that creates new points inside a token account.
 - **Authority transfer**: handing a role (like mint authority) to another address; only one address holds it at a time.
 - **Multisig**: one address that needs several people to approve before it acts.
+- **Leaderboard**: a list of wallets sorted by points, biggest first.

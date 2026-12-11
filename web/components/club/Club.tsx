@@ -8,7 +8,9 @@ import { Fragment, useCallback, useMemo } from "react";
 import type { AppClient } from "@/app/providers";
 import { ConnectButton } from "@/components/ConnectButton";
 import { AwardPoints } from "@/components/points/AwardPoints";
+import { Leaderboard } from "@/components/points/Leaderboard";
 import { SendPoints } from "@/components/points/SendPoints";
+import { useLeaderboard } from "@/components/points/useLeaderboard";
 import { usePoints } from "@/components/points/usePoints";
 import { ClubRoom } from "@/components/useless-club/room/ClubRoom";
 import { PixelButton } from "@/components/useless-club/ui/PixelButton";
@@ -31,6 +33,12 @@ function ConnectedRoom({ address, onDisconnect }: { address: Address; onDisconne
   );
   const wall = useRequest(loadWall);
   const points = usePoints(address);
+  const board = useLeaderboard();
+  // After points change, refresh my number and the ranking.
+  const refreshPoints = () => {
+    points.refresh();
+    board.refresh();
+  };
 
   async function postNote(text: string) {
     try {
@@ -56,10 +64,11 @@ function ConnectedRoom({ address, onDisconnect }: { address: Address; onDisconne
         onDisconnect={onDisconnect}
         points={points.points}
         pointsSymbol={POINTS_SYMBOL}
-        awardPointsSlot={<AwardPoints address={address} onAwarded={points.refresh} />}
+        leaderboardSlot={<Leaderboard entries={board.entries} failed={board.failed} me={address} />}
+        awardPointsSlot={<AwardPoints address={address} onAwarded={refreshPoints} />}
         sendPointsSlot={
           points.points !== null && (
-            <SendPoints address={address} balance={points.points} onSent={points.refresh} />
+            <SendPoints address={address} balance={points.points} onSent={refreshPoints} />
           )
         }
       />

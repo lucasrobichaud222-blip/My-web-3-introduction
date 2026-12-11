@@ -174,7 +174,7 @@ Check the current official docs before each step.
 - [x] Step 12 — `/points` page: show my balance. **Check:** it matches Phantom.
 - [x] Step 13 — Send points to another address. **Check:** both balances change.
 - [x] Step 14 — "Award points" button, only for the mint authority. **Check:** it works for you and fails for your friend.
-- [ ] Step 15 — Your challenge: a leaderboard sorted by balance. **Check:** the order matches the real balances.
+- [x] Step 15 — Your challenge: a leaderboard sorted by balance. **Check:** the order matches the real balances.
 
 **Checkpoint questions:** mint account vs my token account? Why can only I create points? What if I removed the mint authority?
 

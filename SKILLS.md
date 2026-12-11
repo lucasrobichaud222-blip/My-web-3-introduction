@@ -127,6 +127,10 @@ For the exact terminal commands, see [SOLANA-CLI.md](SOLANA-CLI.md). For word me
 **What it is:** a form in the Points Counter, shown only to the mint authority. One transaction creates the receiver's token account if needed and mints into it. Phantom signs as authority. The real lock is on the blockchain, which refuses a mint without the authority's signature.
 **How to redo it:** connect the authority wallet, open the Points Counter in `/club`, enter an address and a whole number, click **Award**, approve. Code: `web/components/points/AwardPoints.tsx`.
 
+### Show a leaderboard
+**What it is:** the site reads each guest's points from the chain, one request at a time, then sorts them biggest first. Wallets with no points are left out. The sorting function is tested separately.
+**How to redo it:** open the Points Counter in `/club`, or `/points`. Code: `web/lib/leaderboard.ts` and `web/components/points/Leaderboard.tsx`. Run the tests with `npm test`.
+
 ---
 
 ## Working habits

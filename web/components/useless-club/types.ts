@@ -18,6 +18,8 @@ export type ClubRoomProps = {
   sendPointsSlot?: ReactNode;
   /** The "award points" form. It shows itself only to the mint authority. */
   awardPointsSlot?: ReactNode;
+  /** The club leaderboard, built outside the room because it reads the chain. */
+  leaderboardSlot?: ReactNode;
   /** Optional extras for nicer states. */
   notesLoading?: boolean;
   notesError?: string | null;

@@ -2,7 +2,7 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: steps 9-14 done (mint authority is now Phantom; Award points form in the Points Counter). Next: step 15, my leaderboard challenge (I try first). Still to answer: the Level 1 final questions.
+Level 2: steps 9-15 built (leaderboard added). Left: the Level 2 checkpoint questions, then Level 3 (badges). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
@@ -31,3 +31,5 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - Note: a Windows program also uses port 3000, so run the club with `npm run dev -- -p 3001`
 - Also: handed the mint authority to Phantom, built the Award points form (visible only to the mint authority)
 - Learned: a token has exactly one mint authority; the lock is the signature, not the address
+- Also: built the leaderboard (ranking function with tests, reads each guest's points one at a time)
+- Review: why is reading balances one guest at a time slow for 50 friends?
