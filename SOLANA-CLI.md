@@ -129,3 +129,21 @@ spl-token authorize <MINT> mint <NEW_ADDRESS>
 
 Only one address can be the mint authority at a time. After this, the old wallet cannot mint anymore.
 My mint authority is now my Phantom wallet. Check it with `spl-token display <MINT>`.
+
+## Remove the mint authority (permanent: do not do it by accident)
+
+```bash
+spl-token authorize <MINT> mint --disable
+```
+
+This sets the authority to none, so **nobody can ever mint again** and the supply is fixed. It cannot be undone. Check `spl-token authorize --help` first. I have not done this on my token.
+
+## The three things people mix up
+
+| What | Example (mine) | Is |
+|---|---|---|
+| Wallet | Phantom, `G6Pc…SX91` | **Me.** Holds SOL, signs, and is the mint authority |
+| Token account | `GWXK…Nr8z` | My pocket for LBN. My balance is stored here |
+| Mint account | `Ai4tpx…HkGT` | The token's own record: supply, decimals, name, authority. Owned by the Token program, not by any wallet |
+
+Sending points changes two **token accounts**. The mint account stays the same, and the supply only changes when points are minted.

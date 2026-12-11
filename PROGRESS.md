@@ -2,13 +2,13 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: steps 9-15 built (leaderboard added). Left: the Level 2 checkpoint questions, then Level 3 (badges). Still to answer: the Level 1 final questions.
+Level 2 done (Lebanon Points, steps 9-15). Next: Level 3, event badges (NFTs). First: answer the Level 1 final questions and re-check the Level 2 mix-up: wallet vs token account vs mint account.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
 ## Completed
 - [x] Wall (instructions.md steps 1-8)
-- [ ] Level 2 - Token
+- [x] Level 2 - Token
 - [ ] Level 3 - Badges
 - [ ] Level 4 - Vote board
 - [ ] Level 5 - Tickets
@@ -33,3 +33,7 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - Learned: a token has exactly one mint authority; the lock is the signature, not the address
 - Also: built the leaderboard (ranking function with tests, reads each guest's points one at a time)
 - Review: why is reading balances one guest at a time slow for 50 friends?
+### 2026-12-10
+- What I built: Level 2 end to end: a token, a points page, Send, Award (mint authority only) and a leaderboard
+- What I learned: wallet, token account and mint account are three different things; only one mint authority at a time; the lock is the signature
+- What confused me (review next time): the mint account is the token's own record, not an account linked to my wallet

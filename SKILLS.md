@@ -75,6 +75,8 @@ For the exact terminal commands, see [SOLANA-CLI.md](SOLANA-CLI.md). For word me
 
 ## My own token: Lebanon Points (LBN)
 
+**Key idea:** three different things. My **wallet** signs and is the mint authority. My **token account** holds my balance. The **mint account** is the token's own record (supply, decimals, name, authority). See the table in [SOLANA-CLI.md](SOLANA-CLI.md).
+
 ### Create a token
 **What it is:** a **mint account**, the token's official record: supply, decimals and who may create more. It starts at zero.
 **How to redo it:** `spl-token create-token --program-2022 --enable-metadata --decimals 0`. Decimals and metadata room cannot be added later.
@@ -126,6 +128,10 @@ For the exact terminal commands, see [SOLANA-CLI.md](SOLANA-CLI.md). For word me
 ### Award points from the website
 **What it is:** a form in the Points Counter, shown only to the mint authority. One transaction creates the receiver's token account if needed and mints into it. Phantom signs as authority. The real lock is on the blockchain, which refuses a mint without the authority's signature.
 **How to redo it:** connect the authority wallet, open the Points Counter in `/club`, enter an address and a whole number, click **Award**, approve. Code: `web/components/points/AwardPoints.tsx`.
+
+### Remove the mint authority (not done yet)
+**What it is:** setting the mint authority to none fixes the supply forever. Good for trust, but permanent.
+**How to redo it:** `spl-token authorize <MINT> mint --disable`. Read `--help` first and only do it on a token I will not need to mint again.
 
 ### Show a leaderboard
 **What it is:** the site reads each guest's points from the chain, one request at a time, then sorts them biggest first. Wallets with no points are left out. The sorting function is tested separately.

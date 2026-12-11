@@ -163,7 +163,7 @@ My-web-3-introduction/
 **Check:** your friend installs Phantom, switches to devnet, opens the link, sends you their address, gets added (then you redeploy), gets faucet SOL and signs the wall. You see their message.
 **Final questions:** what happens, step by step, when you click "Sign the wall"? Can anyone delete a message?
 
-## Level 2 roadmap — Useless Points (not started)
+## Level 2 roadmap — Useless Points (done)
 
 Your own points token on devnet. For learning only: never sold or traded.
 Check the current official docs before each step.
