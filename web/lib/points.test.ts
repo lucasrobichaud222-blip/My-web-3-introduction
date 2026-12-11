@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { totalPoints } from "./points.ts";
+import { mintAuthorityOf, totalPoints } from "./points.ts";
 
 const account = (uiAmount: number | null) => ({
   account: { data: { parsed: { info: { tokenAmount: { uiAmount } } } } },
@@ -20,4 +20,14 @@ test("adds several accounts and ignores a missing amount", () => {
 
 test("ignores data it does not understand", () => {
   assert.equal(totalPoints([{ account: { data: ["abc", "base64"] } }]), 0);
+});
+
+test("reads the mint authority", () => {
+  const mint = { data: { parsed: { info: { mintAuthority: "ABC" } } } };
+  assert.equal(mintAuthorityOf(mint), "ABC");
+});
+
+test("no mint authority means nobody can mint", () => {
+  assert.equal(mintAuthorityOf({ data: { parsed: { info: { mintAuthority: null } } } }), null);
+  assert.equal(mintAuthorityOf(null), null);
 });

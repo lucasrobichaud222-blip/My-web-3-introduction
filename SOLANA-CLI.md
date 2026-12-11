@@ -120,3 +120,12 @@ spl-token transfer Ai4tpxWL4mkfunWiadLzTjzJaU3ZdMT5cJcjkyF6HkGT 20 <PHANTOM_ADDR
 ```
 
 Points use `spl-token transfer`; plain SOL uses `solana transfer`.
+
+## Hand over the mint authority
+
+```bash
+spl-token authorize <MINT> mint <NEW_ADDRESS>
+```
+
+Only one address can be the mint authority at a time. After this, the old wallet cannot mint anymore.
+My mint authority is now my Phantom wallet. Check it with `spl-token display <MINT>`.

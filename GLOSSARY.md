@@ -41,3 +41,6 @@ Words I learned, in simple language. Rewrite them in your own words as you go.
 - **Associated token account (ATA)**: a wallet's standard pocket for one token; its address is worked out from the owner and the mint.
 - **Instruction**: one action inside a transaction. A transaction can hold several, and they succeed or fail together.
 - **Port**: a numbered door on my computer. The club runs on 3001 because Windows uses 3000.
+- **Mint to**: the instruction that creates new points inside a token account.
+- **Authority transfer**: handing a role (like mint authority) to another address; only one address holds it at a time.
+- **Multisig**: one address that needs several people to approve before it acts.

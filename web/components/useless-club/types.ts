@@ -16,6 +16,8 @@ export type ClubRoomProps = {
   pointsSymbol?: string;
   /** The "send points" form, built outside the room because it needs the wallet. */
   sendPointsSlot?: ReactNode;
+  /** The "award points" form. It shows itself only to the mint authority. */
+  awardPointsSlot?: ReactNode;
   /** Optional extras for nicer states. */
   notesLoading?: boolean;
   notesError?: string | null;

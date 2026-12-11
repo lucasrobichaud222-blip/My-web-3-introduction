@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Fragment, useCallback, useMemo } from "react";
 import type { AppClient } from "@/app/providers";
 import { ConnectButton } from "@/components/ConnectButton";
+import { AwardPoints } from "@/components/points/AwardPoints";
 import { SendPoints } from "@/components/points/SendPoints";
 import { usePoints } from "@/components/points/usePoints";
 import { ClubRoom } from "@/components/useless-club/room/ClubRoom";
@@ -55,6 +56,7 @@ function ConnectedRoom({ address, onDisconnect }: { address: Address; onDisconne
         onDisconnect={onDisconnect}
         points={points.points}
         pointsSymbol={POINTS_SYMBOL}
+        awardPointsSlot={<AwardPoints address={address} onAwarded={points.refresh} />}
         sendPointsSlot={
           points.points !== null && (
             <SendPoints address={address} balance={points.points} onSent={points.refresh} />

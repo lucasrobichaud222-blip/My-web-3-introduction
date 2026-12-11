@@ -2,7 +2,7 @@
 import type { PanelProps } from "../types";
 
 export function CountingMachinePanel({ data }: PanelProps) {
-  const { points, pointsSymbol = "LBN", sendPointsSlot } = data;
+  const { points, pointsSymbol = "LBN", sendPointsSlot, awardPointsSlot } = data;
   return (
     <div className="flex flex-col gap-4">
       <div className="border-4 border-ink bg-void p-4 text-center">
@@ -16,6 +16,7 @@ export function CountingMachinePanel({ data }: PanelProps) {
         </p>
       </div>
       <p className="text-frost/70">Club points for learning only. They cannot be sold or traded.</p>
+      {awardPointsSlot}
       {sendPointsSlot}
     </div>
   );

@@ -1,3 +1,9 @@
+/** Reads who may mint from a mint account (jsonParsed). null = nobody can mint anymore. */
+export function mintAuthorityOf(account: { data: unknown } | null | undefined): string | null {
+  const data = account?.data as { parsed?: { info?: { mintAuthority?: string | null } } } | undefined;
+  return data?.parsed?.info?.mintAuthority ?? null;
+}
+
 /**
  * Adds up a wallet's points from its token accounts for ONE token.
  * Usually there is one account (or none), but we add them all to be safe.

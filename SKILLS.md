@@ -119,6 +119,14 @@ For the exact terminal commands, see [SOLANA-CLI.md](SOLANA-CLI.md). For word me
 **What it is:** a Windows program was using port 3000, so the browser showed the wrong project.
 **How to redo it:** in `web`, run `npm run dev -- -p 3001`, then open http://localhost:3001.
 
+### Hand the mint authority to another wallet
+**What it is:** a token has exactly one mint authority. I moved it from my CLI wallet to Phantom so the website can mint with my approval. Only the public address is used.
+**How to redo it:** `spl-token authorize <MINT> mint <NEW_ADDRESS>`, then check with `spl-token display <MINT>`. Double-check the address first: a wrong one locks minting forever.
+
+### Award points from the website
+**What it is:** a form in the Points Counter, shown only to the mint authority. One transaction creates the receiver's token account if needed and mints into it. Phantom signs as authority. The real lock is on the blockchain, which refuses a mint without the authority's signature.
+**How to redo it:** connect the authority wallet, open the Points Counter in `/club`, enter an address and a whole number, click **Award**, approve. Code: `web/components/points/AwardPoints.tsx`.
+
 ---
 
 ## Working habits

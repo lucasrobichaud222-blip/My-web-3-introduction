@@ -2,7 +2,7 @@
 
 ## Current position
 Level 1 done: online at https://my-web-3-introduction.vercel.app/club
-Level 2: steps 9-13 done (Lebanon Points: CLI token, /points page, Send box). Next: step 14 (Award points button, mint authority only). Still to answer: the Level 1 final questions.
+Level 2: steps 9-14 done (mint authority is now Phantom; Award points form in the Points Counter). Next: step 15, my leaderboard challenge (I try first). Still to answer: the Level 1 final questions.
 The project lives in Ubuntu (WSL) at ~/My-web-3-introduction. Work only in that copy.
 Review next time: what does `npm run dev` do? Commit vs push?
 
@@ -29,3 +29,5 @@ Review next time: what does `npm run dev` do? Commit vs push?
 - Also: built the /points page (balance) and a Send box, which builds two instructions in one transaction
 - Review: who pays the deposit for a new token account? Why does the site check amounts before Phantom?
 - Note: a Windows program also uses port 3000, so run the club with `npm run dev -- -p 3001`
+- Also: handed the mint authority to Phantom, built the Award points form (visible only to the mint authority)
+- Learned: a token has exactly one mint authority; the lock is the signature, not the address
